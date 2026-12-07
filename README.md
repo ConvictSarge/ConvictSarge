@@ -1,6 +1,6 @@
 <h1>Hi, I'm Mike</h1>
 
-**Network and systems administrator.** I design, build and run a two-node Proxmox cluster and about 50 self-hosted services, and I automate the boring parts.
+**Systems and network administrator.** I design, build and run a two-node Proxmox cluster and about 50 self-hosted services, and I automate the boring parts. I write up what I build, including what broke.
 
 ### 🖧 What I run
 
@@ -12,17 +12,30 @@
 
 ### 🛠️ Projects
 
-- [**Homelab and Automation Projects**](https://github.com/ConvictSarge/Projects): redacted write-ups of systems I run
-  - [Infrastructure as code for a Proxmox lab](https://github.com/ConvictSarge/Projects/tree/main/infrastructure-as-code): OpenTofu, Ansible, least-privilege API tokens, CI with secret scanning
-  - [Monitoring and centralized logging](https://github.com/ConvictSarge/Projects/tree/main/monitoring-and-logging)
-  - [Small-business back office on n8n](https://github.com/ConvictSarge/Projects/tree/main/small-business-automation)
-  - [Email triage with local LLMs](https://github.com/ConvictSarge/Projects/tree/main/email-triage-local-llm)
-  - [Self-hosted voice and chat assistant](https://github.com/ConvictSarge/Projects/tree/main/self-hosted-assistant)
+[**Homelab and Automation Projects**](https://github.com/ConvictSarge/Projects): redacted write-ups of systems I designed, built and run. A few to start with:
+
+**Networking and infrastructure**
+- [Network modernization for IP video](https://github.com/ConvictSarge/Projects/tree/main/network-modernization): an offline, mixed-vendor network reconciled from evidence with a read-only collector; multi-phase, in progress
+- [Infrastructure as code for a Proxmox lab](https://github.com/ConvictSarge/Projects/tree/main/infrastructure-as-code): OpenTofu, Ansible, least-privilege API tokens, CI with secret scanning
+- [Homelab architecture](https://github.com/ConvictSarge/Projects/tree/main/homelab-architecture): VLANs, cluster, DNS, reverse proxy, monitoring, backups
+- [Router firewall control script](https://github.com/ConvictSarge/Projects/tree/main/router-firewall-control): Bash, iptables and conntrack with idempotent rules and a file lock
+
+**Reliability and security**
+- [Incident write-ups](https://github.com/ConvictSarge/Projects/tree/main/incidents): postmortems, including a self-red-team exercise that found and closed a VLAN hop
+- [Automated backup restore test](https://github.com/ConvictSarge/Projects/tree/main/restore-test): restore, boot and check in an isolated copy
+- [Monitoring as code](https://github.com/ConvictSarge/Projects/tree/main/monitoring-as-code): Prometheus, Loki, provisioned Grafana, validated with promtool
+- [Windows Server and Active Directory lab](https://github.com/ConvictSarge/Projects/tree/main/windows-ad-lab): unattended install, GPOs, onboarding and offboarding in PowerShell
+
+**Automation**
+- [Approval-gated Proxmox fixes in n8n](https://github.com/ConvictSarge/Projects/tree/main/proxmox-approve-and-apply): signed approvals, re-check before change, snapshots, read-back verification
+- [A team of scoped AI agents, isolated at the database](https://github.com/ConvictSarge/Projects/tree/main/scoped-ai-agent-team): per-agent database roles and verified orders
+- [Small-business back office on n8n](https://github.com/ConvictSarge/Projects/tree/main/small-business-automation): PostgreSQL, payments sandbox, e-signature, test-first change control
+
+**Smaller repos**
 - [Pi-hole network DNS](https://github.com/ConvictSarge/Pi-Hole)
 - [WireGuard through PIA](https://github.com/ConvictSarge/Wireguard-PIA)
 - [Active Directory with PowerShell](https://github.com/ConvictSarge/Active-Directory.PowerShell)
 - [Failed RDP logins to GeoIP map (PowerShell)](https://github.com/ConvictSarge/Failed-RDP-Map)
-- [AWS cloud server](https://github.com/ConvictSarge/AWS-Cloud-Server)
 
 ### 📋 How I work
 
